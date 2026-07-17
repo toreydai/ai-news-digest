@@ -63,13 +63,13 @@ aws lambda invoke --function-name ai-news-digest \
   --payload '{"mode":"weekly"}' /tmp/out.json
 ```
 
+## License
+
+MIT - see the [LICENSE](LICENSE) file for details.
+
 ## 免责声明
 
 - 本项目仅供个人学习和信息汇总使用，不用于任何商业目的。
 - 所有新闻内容版权归原始发布媒体所有，本项目仅通过公开 RSS Feed 获取摘要信息，并附有原文链接，不存储或二次分发完整文章内容。
 - AI 生成的中文摘要由 Kimi K2.5 自动翻译生成，可能存在偏差或不准确之处，请以原文为准。
 - 本项目对因使用本工具所产生的任何直接或间接损失不承担责任。
-
-## 开源协议
-
-本项目基于 MIT 协议开源，详见 [LICENSE](./LICENSE) 文件。
